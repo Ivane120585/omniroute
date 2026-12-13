@@ -4,3 +4,23 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "composer"
+    directory: "/open-sse/services/compression/engines/rtk/filters"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directories:
+      - "//"
+      - "/@omniroute/opencode-plugin"
+      - "/@omniroute/opencode-plugin-v2"
+      - "/@omniroute/opencode-provider"
+      - "/electron"
+      - "/open-sse"
+      - "/packages/browser-pool"
+      - "/tests/fixtures/devin-bridge/e2e-workspace"
+    schedule:
+      interval: "weekly"
